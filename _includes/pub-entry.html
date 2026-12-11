@@ -10,7 +10,10 @@
 <article class="pub" id="{{ p.slug }}">
   <div class="pub__tag">
     <span class="pub__venue">{{ p.venue_short | default: p.venue }}</span>
-    {%- if include.poster %}<span class="pub__year">{{ p.date | date: "%Y" }}</span>{% endif %}
+    {%- comment -%} Posters show the year only when the tag doesn't already name it ("KDD 2024" would read "KDD 2024 2024"). {%- endcomment -%}
+    {%- assign p_year = p.date | date: "%Y" -%}
+    {%- assign p_tag = p.venue_short | default: p.venue -%}
+    {%- if include.poster -%}{%- unless p_tag contains p_year %}<span class="pub__year">{{ p_year }}</span>{% endunless -%}{%- endif %}
   </div>
   <div class="pub__body">
     <a class="pub__title" href="{{ base_path }}{{ p.url }}">{{ p.title }}</a>

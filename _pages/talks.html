@@ -18,9 +18,6 @@ author_profile: true
 
 {% assign talk_groups = site.talks | group_by: "location" %}
 <div class="talkmap-block">
-  <div class="talkmap-header">
-    <span class="talkmap-kicker">Where I've Spoken</span>
-  </div>
   <div id="talkmap" class="talkmap" role="img" aria-label="Map of European cities where Andrea D'Angelo has given talks"></div>
 </div>
 
@@ -114,7 +111,7 @@ window.TALK_MARKERS = [
     var items = m.talks.map(function (t) {
       var type = (t.type || 'talk').toLowerCase();
       var label = TYPE_LABEL[type] || 'Talk';
-      var meta = esc(t.venue) + ' &middot; ' + esc(t.date) + (t.remote ? ' &middot; Remote' : '');
+      var meta = esc(t.venue) + '<span class="meta-gap"></span>' + esc(t.date) + (t.remote ? '<span class="meta-gap"></span>Remote' : '');
       var title = t.url
         ? '<a class="talkmap-popup__title" href="' + esc(t.url) + '">' + esc(t.title) + '</a>'
         : '<span class="talkmap-popup__title">' + esc(t.title) + '</span>';

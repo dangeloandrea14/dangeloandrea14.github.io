@@ -33,7 +33,7 @@
 {%- comment -%}
   The venue is dropped when the title already names it (a conference is its own
   venue), and the date is dropped when it would only repeat a year the venue
-  line has already said — "at ECML-PKDD 2026 · 2026" reads as a stutter.
+  line has already said — "at ECML-PKDD 2026 2026" reads as a stutter.
 {%- endcomment -%}
 {%- assign show_venue = true -%}
 {%- if post.title contains post.venue %}{% assign show_venue = false %}{% endif -%}
@@ -52,10 +52,10 @@
     </h3>
     <p class="svc-row__meta">
       <strong>{{ post.role }}</strong>
-      {%- if show_venue %}<span class="svc-sep">&middot;</span>at {{ post.venue }}{% endif -%}
-      {%- if post.location and post.location != "TBA" %}<span class="svc-sep">&middot;</span>{{ post.location }}{% endif -%}
-      {%- if show_when %}<span class="svc-sep">&middot;</span>{{ when }}{% endif -%}
-      {%- if post.websiteurl %}<span class="svc-sep">&middot;</span><a href="{{ post.websiteurl }}" target="_blank" rel="noopener">Website &rarr;</a>{% endif -%}
+      {%- if show_venue %}<span class="svc-sep"></span>at {{ post.venue }}{% endif -%}
+      {%- if post.location and post.location != "TBA" %}<span class="svc-sep"></span>{{ post.location }}{% endif -%}
+      {%- if show_when %}<span class="svc-sep"></span>{{ when }}{% endif -%}
+      {%- if post.websiteurl %}<span class="svc-sep"></span><a href="{{ post.websiteurl }}" target="_blank" rel="noopener">Website &rarr;</a>{% endif -%}
     </p>
   </div>
 

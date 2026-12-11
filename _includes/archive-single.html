@@ -57,7 +57,7 @@
         {% if post.university_key %}
           <span class="uni-badge uni-{{ post.university_key }}">{{ post.venue | split: "," | first }}</span>
         {% endif %}
-        <span style="color: var(--text-muted); font-size: 0.85em;">{{ post.type }} &middot; <strong style="color: var(--text-main); font-size: 1.05em;">{{ post.date | default: "1900-01-01" | date: "%Y" }}</strong></span>
+        <span style="color: var(--text-muted); font-size: 0.85em;">{{ post.type }}<span class="meta-gap"></span><strong style="color: var(--text-main); font-size: 1.05em;">{{ post.date | default: "1900-01-01" | date: "%Y" }}</strong></span>
       </p>
       {% if post.description %}
         <p style="font-size: 0.85em; color: var(--text-muted); margin: 0.2rem 0;">{{ post.description }}</p>
@@ -85,7 +85,7 @@
       <strong style="color: var(--text-main); font-size: 1.05em;">{{ post.date | date: "%Y" }}</strong>
       <span style="color: var(--text-muted); font-size: 0.85em;">({{ post.date | date: "%B" }})</span>
       {% if post.location %}
-        &middot; <span class="talk-location">📍 {{ post.location }}</span>
+        <span class="meta-gap"></span><span class="talk-location">📍 {{ post.location }}</span>
       {% endif %}
     </p>
     {% elsif post.date %}

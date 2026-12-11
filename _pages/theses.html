@@ -97,10 +97,10 @@ open instead of closed (see the <noscript> rule below).
           {%- endif -%}
         </h3>
         <p class="ths-row__sub">
-          <span class="ths-badge ths-badge--open">Available{% if post.level %} &middot; {{ post.level }}{% endif %}</span>
+          <span class="ths-badge ths-badge--open">Available{% if post.level %}<span class="meta-gap"></span>{{ post.level }}{% endif %}</span>
           {%- if post.topics %}{{ post.topics | join: ", " }}{% endif -%}
-          {%- if post.prerequisites %}<span class="ths-sep">&middot;</span>{{ post.prerequisites }}{% endif -%}
-          {%- if post.slidesurl %}<span class="ths-sep">&middot;</span><a class="ths-row__file" href="{{ post.slidesurl | prepend: base_path }}" target="_blank" rel="noopener">Proposal</a>{% endif -%}
+          {%- if post.prerequisites %}<span class="ths-sep"></span>{{ post.prerequisites }}{% endif -%}
+          {%- if post.slidesurl %}<span class="ths-sep"></span><a class="ths-row__file" href="{{ post.slidesurl | prepend: base_path }}" target="_blank" rel="noopener">Proposal</a>{% endif -%}
         </p>
         {% if post.content != blank %}
           <div class="ths-row__detail" id="ths-d-{{ forloop.index }}-a" hidden>
@@ -136,10 +136,10 @@ open instead of closed (see the <noscript> rule below).
           {%- endif -%}
         </h3>
         <p class="ths-row__sub">
-          <span class="ths-badge">Completed{% if post.level %} &middot; {{ post.level }}{% endif %}</span>
+          <span class="ths-badge">Completed{% if post.level %}<span class="meta-gap"></span>{{ post.level }}{% endif %}</span>
           {%- if post.topics %}{{ post.topics | join: ", " }}{% endif -%}
-          {%- if post.student %}<span class="ths-sep">&middot;</span>{{ post.student }}{% endif -%}
-          {%- if post.outcome_url %}<span class="ths-sep">&middot;</span><a class="ths-row__file" href="{{ post.outcome_url }}" target="_blank" rel="noopener">Outcome</a>{% endif -%}
+          {%- if post.student %}<span class="ths-sep"></span>{{ post.student }}{% endif -%}
+          {%- if post.outcome_url %}<span class="ths-sep"></span><a class="ths-row__file" href="{{ post.outcome_url }}" target="_blank" rel="noopener">Outcome</a>{% endif -%}
         </p>
         {% if post.content != blank %}
           <div class="ths-row__detail" id="ths-d-{{ forloop.index }}-c" hidden>

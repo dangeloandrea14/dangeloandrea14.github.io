@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/erasure_cikm
 date: 2025-11-01
 venue: 'Proceedings of the 34th ACM International Conference on Information and Knowledge Management (CIKM 2025)'
-venue_short: 'CIKM 2025'
+venue_short: 'CIKM 2025 Resource'
 paperurl: 'https://doi.org/10.1145/3746252.3761627'
 bibtexurl: 'https://dangeloandrea14.github.io/bibs/conf/erasure_cikm.bib'
 selected: true

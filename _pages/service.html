@@ -127,7 +127,7 @@ Everything here is rendered server-side: there is no JavaScript on this page.
   {% for j in site.data.service.journals %}
     <div class="svc-journal">
       <strong>{{ j.name }}</strong>
-      <span>{{ j.publisher }}{% if j.since %} &middot; since {{ j.since }}{% endif %}</span>
+      <span>{{ j.publisher }}{% if j.since %}<span class="meta-gap"></span>since {{ j.since }}{% endif %}</span>
     </div>
   {% endfor %}
 </div>

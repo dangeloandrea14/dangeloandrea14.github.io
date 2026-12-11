@@ -19,7 +19,7 @@ My research focuses on <strong>Privacy-Preserving Machine Learning</strong> and 
 </div>
 
 <div class="highlight-card-wrap">
-<a class="highlight-card" href="https://cs.au.dk/news-events/news/show-news/artikel/ddsa-postdoc-fellowship-for-andrea-dangelo" target="_blank" rel="noopener"><span class="highlight-rail"></span><img class="au-seal-light" src="images/au-logo-inv.svg" alt="Aarhus University"><img class="au-seal-dark" src="images/au-logo.svg" alt="Aarhus University"><span class="highlight-body"><span class="highlight-kicker">News · June 2026</span><span class="highlight-title">DDSA Postdoc Fellowship for Andrea D’Angelo</span><span class="highlight-sub">Aarhus University · Dept. of Computer Science</span><span class="highlight-cta">Read the article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
+<a class="highlight-card" href="https://cs.au.dk/news-events/news/show-news/artikel/ddsa-postdoc-fellowship-for-andrea-dangelo" target="_blank" rel="noopener"><span class="highlight-rail"></span><img class="au-seal-light" src="images/au-logo-inv.svg" alt="Aarhus University"><img class="au-seal-dark" src="images/au-logo.svg" alt="Aarhus University"><span class="highlight-body"><span class="highlight-kicker">News<span class="meta-gap"></span>June 2026</span><span class="highlight-title">DDSA Postdoc Fellowship for Andrea D’Angelo</span><span class="highlight-sub">Aarhus University, Department of Computer Science</span><span class="highlight-cta">Read the article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></a>
 </div>
 
 <div class="rose-divider" aria-hidden="true"><span></span></div>
@@ -35,10 +35,6 @@ My research focuses on <strong>Privacy-Preserving Machine Learning</strong> and 
 | 2026 | 📘 Published in **Springer's Machine Learning Journal**, ECML-PKDD 2026 Journal track |
 |2026 | 🏅 Won a Postdoc position at **Aarhus University** |
 | 2026 | 🎓 Defended my Ph.D. **cum laude** with **Doctor Europaeus** distinction! |
-| 2025 | 📘 Published in **Springer's Machine Learning Journal** |
-| 2025 | 👥 Hosted WIPE-OUT, a Workshop on *Machine Unlearning* at **ECML-PKDD 2025** |
-| 2025 | 📘 Published at **IJCAI 2025 Demo**, **CIKM 2025** |
-| 2025 | 🌍 Visiting Ph.D. — **Aarhus University**, Denmark |
 
 <h2 class="section-kicker">Projects</h2>
 

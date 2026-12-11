@@ -27,7 +27,6 @@ visible and every "Slides" link still works.
 {% assign n_courses    = site.teaching | size %}
 
 <!-- ---------- 1. Institution wall (also the filter) ---------- -->
-<h2 class="section-kicker">Institutions</h2>
 
 <div class="tch-wall" role="group" aria-label="Filter courses by institution">
   {% for entry in site.data.universities %}
@@ -110,9 +109,9 @@ visible and every "Slides" link still works.
           </h3>
           <p class="tch-course__meta">
             <span class="tch-course__uni">{{ uni.name | default: post.venue }}</span>
-            {% if post.programme %}<span class="tch-sep">&middot;</span>{{ post.programme }}{% endif %}
-            <span class="tch-sep">&middot;</span>{{ post.type }}
-            {% if post.location %}<span class="tch-sep">&middot;</span>{{ post.location }}{% endif %}
+            {% if post.programme %}<span class="tch-sep"></span>{{ post.programme }}{% endif %}
+            <span class="tch-sep"></span>{{ post.type }}
+            {% if post.location %}<span class="tch-sep"></span>{{ post.location }}{% endif %}
           </p>
           {% if post.description %}
             <p class="tch-course__desc">{{ post.description }}</p>
@@ -125,7 +124,6 @@ visible and every "Slides" link still works.
         </div>
 
         <div class="tch-course__actions">
-          <span class="tch-course__yearbadge" aria-hidden="true">{{ year }}</span>
           {% if post.slidesurl %}
             <a class="tch-btn tch-btn--slides" href="{{ post.slidesurl }}" target="_blank" rel="noopener">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"

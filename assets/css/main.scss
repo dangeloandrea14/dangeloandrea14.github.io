@@ -764,13 +764,7 @@ html[data-theme="dark"] .pub-stat + .pub-stat { border-left-color: #3a3a3a; }
   text-decoration: none;
 }
 .pub-venue:hover { text-decoration: underline; }
-.pub-venue + .pub-venue { margin-left: 0.55rem; }
-.pub-venue + .pub-venue::before {
-  content: "·";
-  color: var(--text-muted);
-  margin-right: 0.55rem;
-  font-weight: 400;
-}
+.pub-venue + .pub-venue { margin-left: 1.1rem; }
 html[data-theme="dark"] .pub-venue { color: $au-blue-light; }
 
 /* ==========================================================
@@ -1445,7 +1439,7 @@ html[data-theme="dark"] .tch-course__chip {
   line-height: 1.45;
 }
 .tch-course__uni { font-weight: 600; color: var(--text-main); }
-.tch-sep { margin: 0 0.4rem; opacity: 0.55; }
+.tch-sep { display: inline-block; width: 1.1rem; }
 
 .tch-course__desc {
   margin: 0 0 0.4rem;
@@ -1467,17 +1461,7 @@ html[data-theme="dark"] .tch-course__chip {
   white-space: nowrap;
 }
 
-.tch-course__yearbadge {
-  display: block;
-  padding-bottom: 0.3rem;
-  border-bottom: 1px solid #ddd;
-  font-family: "Newsreader", Georgia, "Times New Roman", serif;
-  font-size: 1.08rem;
-  line-height: 1;
-  color: var(--text-muted);
-}
-html[data-theme="dark"] .tch-course__yearbadge { border-bottom-color: #3a3a3a; }
-.tch-btn { justify-content: center; }
+html[data-theme="dark"] .tch-btn { justify-content: center; }
 
 .tch-btn {
   display: inline-flex;
@@ -1593,13 +1577,7 @@ html[data-theme="dark"] .tch-btn--request { border-color: #4a4a4a; }
     gap: 0.75rem;
     margin-top: 0.65rem;
   }
-  .tch-course__yearbadge {
-    order: 3;
-    margin-left: auto;
-    padding-bottom: 0;
-    border-bottom: 0;
-  }
-  .tch-course__desc { font-size: 0.8rem; }
+    .tch-course__desc { font-size: 0.8rem; }
 }
 
 /* ==========================================================================
@@ -1879,7 +1857,7 @@ html[data-theme="dark"] .ths-row__detail { border-left-color: #3a3a3a; }
   line-height: 1.5;
   color: var(--text-muted);
 }
-.ths-sep { margin: 0 0.4rem; opacity: 0.5; }
+.ths-sep { display: inline-block; width: 1.1rem; }
 .ths-row__out { font-weight: 600; }
 
 .ths-badge {
@@ -2353,7 +2331,9 @@ html[data-theme="dark"] .svc-row:hover { background: rgba($au-blue-light, 0.06);
   color: var(--text-muted);
 }
 .svc-row__meta strong { color: var(--text-main); font-weight: 600; }
-.svc-sep { padding: 0 0.35rem; opacity: 0.5; }
+.svc-sep { display: inline-block; width: 1.1rem; }
+/* Plain gap between meta items: the site uses no separator glyphs. */
+.meta-gap { display: inline-block; width: 1.1rem; }
 
 .svc-chip {
   display: inline-block;
