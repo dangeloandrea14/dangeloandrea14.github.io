@@ -1057,9 +1057,32 @@ html[data-theme="dark"] .rose-sign { border-top-color: #3a3a3a; }
   height: 46px;
   opacity: 0.85;
   cursor: help;
+  transform-origin: 50% 100%;   /* pivot at the stem, so it sways rather than spins */
   transition: opacity 0.15s ease, transform 0.15s ease;
 }
-.rose-sign__mark:hover { opacity: 1; transform: translateY(-2px); }
+/* On hover a rose lifts a touch and sways once, like a flower in a light breeze.
+   Shared by the footer roses, the homepage divider, and the masthead logo
+   (which sways when its whole link, name included, is hovered). */
+.rose-sign__mark:hover {
+  opacity: 1;
+  animation: rose-sway 1.1s ease-in-out forwards;
+}
+.rose-divider span,
+.site-rose { transform-origin: 50% 100%; }
+.rose-divider span:hover,
+.site-home:hover .site-rose { animation: rose-sway 1.1s ease-in-out forwards; }
+@keyframes rose-sway {
+  0%   { transform: translateY(0)    rotate(0); }
+  25%  { transform: translateY(-2px) rotate(-6deg); }
+  55%  { transform: translateY(-2px) rotate(4deg); }
+  80%  { transform: translateY(-2px) rotate(-1.5deg); }
+  100% { transform: translateY(-2px) rotate(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rose-sign__mark:hover { animation: none; transform: translateY(-2px); }
+  .rose-divider span:hover,
+  .site-home:hover .site-rose { animation: none; }
+}
 
 /* institution tints — University of L'Aquila gold #f4c645 (its logo
    yellow) and Aarhus blue. Gold reads lighter than blue, so give it
