@@ -15,7 +15,7 @@ redirect_from:
 <div style="line-height: 1.8; font-size: 1.05em;">
 I’m a <strong>DDSA Postdoctoral Fellow</strong> at <a href="https://cs.au.dk/">Aarhus University</a> 🇩🇰, working on <strong>Robust Graph Unlearning</strong>.
 <br><br>
-My research focuses on <strong>Privacy-Preserving Machine Learning</strong> and <strong>Machine Unlearning</strong>. I have published papers at NeurIPS, EMNLP, and Springer’s Machine Learning, among others.
+My research focuses on <strong>Privacy-Preserving Machine Learning</strong> and <strong>Machine Unlearning</strong>. I have published papers at NeurIPS, ICLR, EMNLP, and Springer’s Machine Learning, among others.
 </div>
 
 <div class="highlight-card-wrap">
@@ -28,6 +28,7 @@ My research focuses on <strong>Privacy-Preserving Machine Learning</strong> and 
 
 | Year | Achievement |
 |------|--------------|
+| 2026 | 📘 Accepted at **ICLR 2027** |
 | 2026 | 📘 Accepted at **NeurIPS 2026** |
 | 2026 | 📘 Accepted at **EMNLP 2026 Findings** |
 | 2026 | 🏅 Selected as a **DAAD AInet Fellow** — Postdoc-NeT-AI on *Reliable AI* |
